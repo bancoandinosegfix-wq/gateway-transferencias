@@ -1,6 +1,6 @@
 # gateway-transferencias
 
-Gateway de transferencias inmediatas CBU/CVU
+Gateway de transferencias inmediatas por SPI
 
 | | |
 |---|---|

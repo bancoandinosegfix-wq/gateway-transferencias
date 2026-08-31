@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project xmlns="http://maven.apache.org/POM/4.0.0">
   <modelVersion>4.0.0</modelVersion>
-  <groupId>ar.com.bancoandino</groupId>
+  <groupId>ec.com.bancoandino</groupId>
   <artifactId>gateway-transferencias</artifactId>
   <version>2.3.0</version>
-  <description>Gateway de transferencias inmediatas CBU/CVU</description>
+  <description>Gateway de transferencias inmediatas por SPI</description>
   <properties><maven.compiler.source>17</maven.compiler.source><maven.compiler.target>17</maven.compiler.target></properties>
   <dependencies>
     <dependency><groupId>org.apache.logging.log4j</groupId><artifactId>log4j-core</artifactId><version>2.14.1</version></dependency>
